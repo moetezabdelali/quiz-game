@@ -1,0 +1,10 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  height: 50vh;
+  background-image: linear-gradient(to right,#595cff,#c6f8ff);
+  font-family: 'Quicksand';
+}

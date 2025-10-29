@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "What is the capital city of Tunisia?",
+    option1: "Sfax",
+    option2: "Tunis",
+    option3: "Sousse",
+    option4: "Gabes",
+    ans: 2,
+  },
+  {
+    question: "In which year did Tunisia gain independence?",
+    option1: "1956",
+    option2: "1962",
+    option3: "1945",
+    option4: "1970",
+    ans: 1,
+  },
+  {
+    question: "What is the currency of Tunisia?",
+    option1: "Dollar",
+    option2: "Dirham",
+    option3: "Dinar",
+    option4: "Pound",
+    ans: 3,
+  },
+  {
+    question: "Which ancient city in Tunisia was once a powerful empire?",
+    option1: "Carthage",
+    option2: "Alexandria",
+    option3: "Leptis Magna",
+    option4: "Tripoli",
+    ans: 1,
+  },
+  {
+    question: "What is the official language of Tunisia?",
+    option1: "Arabic",
+    option2: "French",
+    option3: "English",
+    option4: "Italian",
+    ans: 1,
+  },
+];
